@@ -1,0 +1,16 @@
+# Локальное окружение и секреты
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
